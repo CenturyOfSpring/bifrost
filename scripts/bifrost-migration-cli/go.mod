@@ -14,7 +14,7 @@ replace github.com/mark3labs/mcp-go => github.com/maximhq/mcp-go v0.0.0-20261215
 require (
 	github.com/maximhq/bifrost/core v1.21.0
 	github.com/maximhq/bifrost/framework v1.15.0
-	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2
+	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.18.0
 	golang.org/x/crypto v0.59.0
